@@ -1,0 +1,56 @@
+### Enpdoint Hola mundo
+
+
+GET  http://127.0.0.1:8000/
+
+
+### Ejemplo de endpoint para sumar
+
+POST  http://127.0.0.1:8000/sumar 
+Content-Type:  application/json
+
+# validarlos siempre en la alguna aplicacion
+{
+    "num1": 2,
+    "num2": 8
+}
+
+### Consultar todos los contactos
+GET  http://127.0.0.1:8000/contactos/
+Authorization: Bearer 12345
+Code-Val:007
+     
+### consultar un contacto
+
+GET  http://127.0.0.1:8000/contactos/2    
+Authorization: Bearer 12345
+# el barra/2 trae el id que le pidamos
+
+### crear o registrar contacto
+POST   http://127.0.0.1:8000/contactos/
+Content-Type: application/json
+Authorization: Bearer 12345
+
+{
+    "nombre" : "juan perez",
+
+    "telfono" : "+57 310 553 0413",
+
+    "email" : "lalala@peep.com"
+}
+
+### acualziar contacto
+PUT   http://127.0.0.1:8000/contactos/1
+Content-Type: application/json
+Authorization: Bearer 12345
+
+{
+    "nombre" : "ana banana",
+
+    "telfono" : "+57 310 354 4410",
+
+    "email" : "correoNoMaligno@peep.com"
+}
+### eliminar
+DELETE  http://127.0.0.1:8000/contactos/1
+Authorization: Bearer 12345
